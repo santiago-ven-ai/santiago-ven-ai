@@ -39,11 +39,11 @@ Senior Data Engineer with **6+ years** of experience across Python, SQL, Java, a
 
 ## 📊 GitHub Stats
 
-![GitHub Stats](https://helio-github-stats.vercel.app/api?username=Codemonster808&show_icons=true&theme=radical&hide_border=true&count_private=true)
+![GitHub Stats](https://helio-github-stats.vercel.app/api?username=santiago-ven-ai&show_icons=true&theme=radical&hide_border=true&count_private=true)
 
-![GitHub Streak](https://streak-stats.demolab.com/?user=Codemonster808&theme=radical&hide_border=true)
+![GitHub Streak](https://streak-stats.demolab.com/?user=santiago-ven-ai&theme=radical&hide_border=true)
 
-![Top Languages](https://helio-github-stats.vercel.app/api/top-langs/?username=Codemonster808&layout=compact&theme=radical&hide_border=true)
+![Top Languages](https://helio-github-stats.vercel.app/api/top-langs/?username=santiago-ven-ai&layout=compact&theme=radical&hide_border=true)
 
 ---
 
@@ -87,15 +87,15 @@ Senior Data Engineer with **6+ years** of experience across Python, SQL, Java, a
 
 ## 💼 Portfolio
 
-Five LocalStack-based projects proving production-grade Python/SQL/PySpark data engineering plus two RAG/agentic builds — each with real tests against emulated AWS infra (not mocks), CI that lints/type-checks/security-scans on every push, and an ADR per repo naming the alternatives rejected, not just the choice made. Full index, build order, and rationale: **[portfolio-overview](https://github.com/Codemonster808/portfolio-overview)**.
+Five LocalStack-based projects proving production-grade Python/SQL/PySpark data engineering plus two RAG/agentic builds — each with real tests against emulated AWS infra (not mocks), CI that lints/type-checks/security-scans on every push, and an ADR per repo naming the alternatives rejected, not just the choice made. Full index, build order, and rationale: **[portfolio-overview](https://github.com/santiago-ven-ai/portfolio-overview)**.
 
 | # | Repo | Sector | Core skill it proves |
 |---|---|---|---|
-| 1 | [fintech-txn-integrity-pipeline](https://github.com/Codemonster808/fintech-txn-integrity-pipeline) | Fintech | Exactly-once ingestion, schema evolution, Parquet compaction |
-| 2 | [banking-engagement-warehouse](https://github.com/Codemonster808/banking-engagement-warehouse) | Fintech | Dimensional modeling, SCD Type 2, quality gates that block bad loads |
-| 3 | [agentic-claims-copilot](https://github.com/Codemonster808/agentic-claims-copilot) | Fintech / AI | Agentic retrieval loop (plan → retrieve → observe → retry) with a hard token budget |
-| 4 | [delivery-eta-mesh](https://github.com/Codemonster808/delivery-eta-mesh) | Food delivery | Event-time handling, Spark skew mitigation, Java/Fargate worker |
-| 5 | [geo-doc-extraction-agent](https://github.com/Codemonster808/geo-doc-extraction-agent) | Mining / AI | Confidence-gated extraction, domain schema validation |
+| 1 | [fintech-txn-integrity-pipeline](https://github.com/santiago-ven-ai/fintech-txn-integrity-pipeline) | Fintech | Exactly-once ingestion, schema evolution, Parquet compaction |
+| 2 | [banking-engagement-warehouse](https://github.com/santiago-ven-ai/banking-engagement-warehouse) | Fintech | Dimensional modeling, SCD Type 2, quality gates that block bad loads |
+| 3 | [agentic-claims-copilot](https://github.com/santiago-ven-ai/agentic-claims-copilot) | Fintech / AI | Agentic retrieval loop (plan → retrieve → observe → retry) with a hard token budget |
+| 4 | [delivery-eta-mesh](https://github.com/santiago-ven-ai/delivery-eta-mesh) | Food delivery | Event-time handling, Spark skew mitigation, Java/Fargate worker |
+| 5 | [geo-doc-extraction-agent](https://github.com/santiago-ven-ai/geo-doc-extraction-agent) | Mining / AI | Confidence-gated extraction, domain schema validation |
 
 ---
 
@@ -142,7 +142,7 @@ Five LocalStack-based projects proving production-grade Python/SQL/PySpark data 
 
 [![LinkedIn](https://img.shields.io/badge/-LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/santiago-venegas1)
 [![Email](https://img.shields.io/badge/-Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:santiago.venegas@yandex.com)
-[![Portfolio](https://img.shields.io/badge/-Portfolio-000000?style=flat-square&logo=googlechrome&logoColor=white)](https://github.com/Codemonster808/portfolio-overview)
+[![Portfolio](https://img.shields.io/badge/-Portfolio-000000?style=flat-square&logo=googlechrome&logoColor=white)](https://github.com/santiago-ven-ai/portfolio-overview)
 
 ---
-⭐️ From [Codemonster808](https://github.com/Codemonster808)
+⭐️ From [santiago-ven-ai](https://github.com/santiago-ven-ai)
