@@ -2,14 +2,14 @@
 
 **Sr. Data Engineer** | Bogotá, Colombia
 
-Senior Data Engineer with **6+ years** of experience across Python, SQL, Java, and Go — frameworks like PySpark, FastAPI/Flask, and Spring Boot/Gin, on cloud platforms including DynamoDB, S3, Step Functions, Lambda, EC2, Fargate, and Redshift. Specialized in fintech, food delivery, and mining (geophysical data extraction), at companies including iFood, Bancolombia, and Mastercard: daily multi-step Impala pipelines, ownership of a Postgres engagement process DB, migrating Impala logic to PostgreSQL, checkpointed extracts with mid-run resume, and production PySpark ETL in banking.
+Senior Data Engineer with **6+ years** of experience across Python, SQL, Java, and Go — frameworks like PySpark, FastAPI/Flask, and Spring Boot/Gin, on cloud platforms including DynamoDB, S3, Step Functions, Lambda, EC2, Fargate, and Redshift. Specialized in fintech, food delivery, and mining (geophysical data extraction), at companies including iFood, Bancolombia, Mastercard, and S&P Global: daily multi-step Impala pipelines, ownership of a Postgres engagement process DB, migrating Impala logic to PostgreSQL, checkpointed extracts with mid-run resume, production PySpark ETL in banking, and current ML work on containerized document generation with Amazon Bedrock, recommendation-system workflow improvements from an investigation spike, and UI work on a talk-to-your-data application.
 **AWS Solutions Architect – Associate** · **Databricks Data Engineer Associate**
 
 ## 🚀 About Me
-- 🔭 I'm currently working at **Epam** as a Sr Data Engineer
+- 🔭 I'm currently working at **EPAM** as a **Machine Learning Engineer** on the **S&P Global** engagement
 - 🌱 Currently building a 5-repo portfolio of production-pattern data pipelines (fintech, food delivery, mining) — real tests against emulated AWS infra, CI that lints/type-checks/security-scans, ADRs naming the trade-offs
 - 👯 Looking to collaborate on interesting data engineering / AI projects
-- 💬 Ask me about Python, PySpark, SQL, AWS, agentic/RAG pipelines
+- 💬 Ask me about Python, PySpark, SQL, AWS, Amazon Bedrock, recommendation systems, talk-to-your-data apps, agentic/RAG pipelines
 - 📫 How to reach me: **santiago.venegas@yandex.com**
 - 📍 Located in: **Bogotá, Colombia**
 
@@ -34,6 +34,7 @@ Senior Data Engineer with **6+ years** of experience across Python, SQL, Java, a
 ![Lambda](https://img.shields.io/badge/-Lambda-FF9900?style=flat-square&logo=awslambda&logoColor=white)
 ![Step Functions](https://img.shields.io/badge/-Step%20Functions-FF4F8B?style=flat-square&logo=amazonaws&logoColor=white)
 ![Redshift](https://img.shields.io/badge/-Redshift-8C4FFF?style=flat-square&logo=amazonredshift&logoColor=white)
+![Amazon Bedrock](https://img.shields.io/badge/-Amazon%20Bedrock-232F3E?style=flat-square&logo=amazonaws&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 
@@ -49,8 +50,14 @@ Senior Data Engineer with **6+ years** of experience across Python, SQL, Java, a
 
 ## Work experience
 
+### EPAM — Client: S&P Global
+**Machine Learning Engineer** | September 2026 – Present
+- Built a containerized workflow that generates documents and integrates AI suggestions using the Amazon Bedrock SDK
+- Improved the workflow of a recommendation system after an investigation spike
+- Improved the UI of a talk-to-your-data application
+
 ### EPAM — Client: Mastercard
-**Data Engineer** | March 2024 – Present
+**Data Engineer** | March 2024 – May 2026
 - Built daily multi-step Impala SQL pipelines for card engagement: segmentation, consent/eligibility rules, journey state, and campaign-ready communication exports
 - Designed Python orchestration with checkpoints, retries, and logging so long warehouse extracts/loads can resume without full restarts
 - Migrated engagement business logic from Impala to PostgreSQL (PL/pgSQL), preserving history and exit rules
@@ -133,10 +140,10 @@ Five LocalStack-based projects proving production-grade Python/SQL/PySpark data 
 | **Python** | pandas, PySpark, NumPy, pyodbc, psycopg2, SQLAlchemy |
 | **Frameworks** | FastAPI, Flask, Spring Boot, Gin |
 | **Big data** | Hadoop, Spark, Apache Sqoop, Databricks |
-| **Cloud (AWS)** | S3, DynamoDB, Step Functions, Lambda, EC2, Fargate, Redshift — AWS SAA certified |
+| **Cloud (AWS)** | S3, DynamoDB, Step Functions, Lambda, EC2, Fargate, Redshift, Amazon Bedrock — AWS SAA certified |
 | **Data engineering** | ETL/ELT, batch integration, checkpoint/resume loads, data quality, schema migration, scheduling |
 | **BI / analytics** | Tableau, Power BI, Excel |
-| **ML (background)** | scikit-learn, Jupyter |
+| **ML / GenAI** | scikit-learn, Jupyter, Amazon Bedrock SDK, recommendation-system workflows, containerized document generation, talk-to-your-data UI |
 
 ## 📫 Connect with me
 
